@@ -8,6 +8,10 @@ The dashboard analyses restaurant operations and performance, focusing on sales,
 
 The objective is to provide useful business insights that can support better decision-making and improve operational efficiency.
 
+## Dashboard Preview
+
+![Restaurant_ Performance_ Dashboard](restaurant _dashboard.png)
+
 ## Tools and Technologies
 
 - Microsoft Power BI
