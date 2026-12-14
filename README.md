@@ -10,7 +10,7 @@ The objective is to provide useful business insights that can support better dec
 
 ## Dashboard Preview
 
-![Restaurant_ Performance_ Dashboard](restaurant _dashboard.png)
+![Restaurant_ Performance_ Dashboard](Restaurant _Dashboard.png)
 
 ## Tools and Technologies
 
